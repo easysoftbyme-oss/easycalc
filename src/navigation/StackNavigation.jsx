@@ -7,7 +7,7 @@ const Stack = createNativeStackNavigator({
 import HomeScreen from '../screens/HomeScreen';
 import SettingsScreen from '../screens/SettingsScreen';
 import ProfileScreen from '../screens/ProfileScreen';
-import NotificationsScreen from '../screens/NotificationsScreen';
+import NotificationsScreen from '../screens/NotificationScreen';
 import AnimalsScreen from '../screenss/AnimalsScreen';
 import QuizScreen from '../screenss/QuizScreen';
 
